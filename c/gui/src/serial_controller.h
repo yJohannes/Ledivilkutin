@@ -29,4 +29,3 @@ namespace ledv::gui
         bool ReadLine(std::string& line);
     };
 } // namespace ledv::gui
-

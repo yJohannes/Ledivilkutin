@@ -28,4 +28,3 @@ int8_t sat_add_s8(int8_t x, int8_t y)
 
     return result;
 }
-
